@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TBD — Comparisons You Can Trust</title>
+
+  <link rel="icon" type="image/png" href="assets/tags-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<header class="mobile-header">
+  <span class="mobile-header__title">TBD</span>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+<nav class="mobile-nav-drawer" id="mobileNavDrawer">
+  <button class="drawer-close" id="drawerClose">✕</button>
+  <span class="sidebar__title">TBD</span>
+  <ul class="nav-list">
+    <li><a href="#overview">Project Overview</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#problem">The Challenge</a></li>
+    <li><a href="#landscape">Current Landscape</a></li>
+    <li><a href="#hmw">Problem Statement</a></li>
+    <li><a href="#personas">Ideation</a></li>
+    <li><a href="#design">Design System</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#usability">Usability Testing</a></li>
+    <li><a href="#next-steps">Next Steps</a></li>
+    <li><a href="#learning">What We Learned</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrapper">
+
+  <aside class="sidebar">
+    <div class="sidebar__logo">
+      <img class="sidebar__logo-mark" src="/assets/tbd-logo.png" />
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#overview">Project Overview</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#problem">The Challenge</a></li>
+        <li><a href="#landscape">Current Landscape</a></li>
+        <li><a href="#hmw">Problem Statement</a></li>
+        <li><a href="#personas">Ideation</a></li>
+        <li><a href="#design">Design System</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#usability">Usability Testing</a></li>
+        <li><a href="#next-steps">Next Steps</a></li>
+        <li><a href="#learning">What We Learned</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__eyebrow">UX Case Study &middot; MUXD 5203.02 &middot; August 2025</p>
+      <img class="hero__image" src="assets/tbd-header-image.gif" alt="TBD app hero screenshot" />
+      <h1 class="hero__title">Helping you cut through the noise<span> of endless tabs, scattered reviews, and decision fatigue.</span></h1>
+    </section>
+
+
+    <!-- OVERVIEW -->
+    <section class="section" id="overview">
+      <p class="section__label">01 &mdash; Overview</p>
+      <h2 class="section__title">Project Overview</h2>
+
+      <div class="overview-grid">
+        <div class="overview-card overview-card--hero">
+          <p class="overview-card__label">TL;DR</p>
+          <p>We designed TBD, a personalized product comparison app that guides shoppers toward confident, value-aligned purchase decisions.</p>
+        </div>
+        <div class="overview-card overview-card--plain">
+          <p class="overview-card__label problem-label">Problem</p>
+          <p>Online shopping is overwhelming. Shoppers drown in options and biased recommendations, and still end up less confident than when they started.</p>
+          <div class="stat-callout">
+            <span class="stat-callout__number">74%</span>
+            <p class="stat-callout__text">of shoppers <strong>abandon purchases</strong> when faced with too many choices. Not because they don't want to buy, but because the process is too overwhelming to finish.</p>
+            <p class="stat-callout__source"> — Accenture</p>
+          </div>
+        </div>
+        
+        <div class="overview-card">
+          <div class="overview-row">
+          <img src="assets/solution.svg"/>
+          <div>
+          <p class="overview-card__label">Solution</p>
+          <p>A comparison tool that learns what matters to you and surfaces a curated shortlist with side-by-side comparisons tailored to your goals.</p>
+          </div>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-row">
+          <img src="assets/impact.svg"/>
+          <div>
+          <p class="overview-card__label">Impact</p>
+          <p>Usability testing validated that transparent sourcing and goal-aligned scoring significantly increased user confidence.</p>
+          </div>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+
+
+    <!-- TEAM -->
+    <section class="section" id="team">
+      <p class="section__label">02 &mdash; Team</p>
+      <h2 class="section__title">Meet the Team</h2>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <img class="team-card__avatar" src="assets/kiana-headshot.png" alt="Kiana Suchecki" />
+          <p class="team-card__name">Kiana Suchecki</p>
+          <p class="team-card__role">UX Designer</p>
+        </div>
+        <div class="team-card">
+          <img class="team-card__avatar" src="assets/mary-headshot.png" alt="Mary Wilder" />
+          <p class="team-card__name">Mary Wilder</p>
+          <p class="team-card__role">UX Designer</p>
+        </div>
+        <div class="team-card">
+          <img class="team-card__avatar" src="assets/rucha-headshot.png" alt="Rucha Sardesai" />
+          <p class="team-card__name">Rucha Sardesai</p>
+          <p class="team-card__role">UX Designer</p>
+        </div>
+        <div class="team-card">
+          <img class="team-card__avatar" src="assets/Jamal-headshot.png" alt="Jamal Simpson" />
+          <p class="team-card__name">Jamal Simpson</p>
+          <p class="team-card__role">UX Designer</p>
+        </div>
+      </div>
+
+      <h3>My Role</h3>
+      <p>[Describe your specific contributions here — what did you own or lead? What skills did you develop or apply? For example: research synthesis, interaction design, prototyping, usability facilitation, design system work, etc.]</p>
+    </section>
+
+
+    <!-- THE PROBLEM -->
+    <section class="section" id="problem">
+      <p class="section__label">03 &mdash; The Challenge</p>
+      <h2 class="section__title">Online shopping should feel empowering, not overwhelming.</h2>
+
+      <p>Shoppers sift through hundreds of products, dozens of review sites, and an avalanche of ads just to buy a sofa or a pair of headphones. The tools that exist aren't built to help. They're built to sell.</p>
+
+      <h3 class="journey-heading">Current User Journey</h3>
+      <p class="journey-subtitle">Buying something online, step by painful step.</p>
+
+      <div class="journey-wrapper">
+      <div class="journey-timeline">
+        <span class="journey-timeline__node"></span>
+        <span class="journey-timeline__node"></span>
+        <span class="journey-timeline__node"></span>
+        <span class="journey-timeline__node"></span>
+        <span class="journey-timeline__node"></span>
+      </div>
+      <ul class="journey-steps">
+        <li class="journey-step">
+          <div class="journey-step__icon">
+            <span class="journey-step__num">01</span>
+            <img src="assets/need-lightbulb.svg"/>
+          </div>
+          <div class="journey-step__body">
+            <p class="journey-step__title">Need Identified</p>
+            <span class="journey-step__problem">Too many choices</span>
+          </div>
+        </li>
+        <li class="journey-step">
+          <div class="journey-step__icon">
+            <span class="journey-step__num">02</span>
+            <img src="assets/research.svg" style="width:2.6rem;height:2.6rem;"/>
+          </div>
+          <div class="journey-step__body">
+            <p class="journey-step__title">Research &amp; Discovery</p>
+            <span class="journey-step__problem">Scattered, conflicting info</span>
+          </div>
+        </li>
+        <li class="journey-step">
+          <div class="journey-step__icon">
+            <span class="journey-step__num">03</span>
+            <img src="assets/comparison-scale.svg" style="width:2.6rem;height:2.6rem;"/>
+          </div>
+          <div class="journey-step__body">
+            <p class="journey-step__title">Comparison</p>
+            <span class="journey-step__problem">No centralized tool</span>
+          </div>
+        </li>
+        <li class="journey-step">
+          <div class="journey-step__icon">
+            <span class="journey-step__num">04</span>
+            <img src="assets/decision.svg"/>
+          </div>
+          <div class="journey-step__body">
+            <p class="journey-step__title">Decision Fatigue</p>
+            <span class="journey-step__problem">Overwhelmed by noise</span>
+          </div>
+        </li>
+        <li class="journey-step">
+          <div class="journey-step__icon">
+            <span class="journey-step__num">05</span>
+            <img src="assets/regret.svg"/>
+          </div>
+          <div class="journey-step__body">
+            <p class="journey-step__title">Regret or Abandon</p>
+            <span class="journey-step__problem">Not confident in choice</span>
+          </div>
+        </li>
+      </ul>
+      </div>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">Instead of empowering users, the current journey fragments their research and leaves them less confident in their purchase.</p>
+      </div>
+
+    </section>
+
+
+    <!-- CURRENT LANDSCAPE -->
+    <section class="section" id="landscape">
+      <p class="section__label">04 &mdash; Landscape</p>
+      <h2 class="section__title">Existing solutions fall short.</h2>
+
+      <p>The market has tools, but none were built around the shopper's goals.</p>
+
+      <table class="competitor-table">
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>What it does well</th>
+            <th>Where it falls short</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Amazon</td>
+            <td><span class="check">✓</span> Works inside the Amazon ecosystem</td>
+            <td><span class="cross">✗</span> Limited scope — Amazon products only</td>
+          </tr>
+          <tr>
+            <td>Google Shopping</td>
+            <td><span class="check">✓</span> Price-focused with broad coverage</td>
+            <td><span class="cross">✗</span> Not personalized to your goals</td>
+          </tr>
+          <tr>
+            <td>BuzzFeed / Editorial</td>
+            <td><span class="check">✓</span> Trusted recommendations with clear voice</td>
+            <td><span class="cross">✗</span> Editorial bias, static, not interactive</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="landscape-bottomline">None of these tools ask what matters <b><em>to you</em></b>. None explain their reasoning. <b>None guide you from "I need something" to "I'm confident in this choice."</b></p>
+    </section>
+
+
+    <!-- PERSONAS -->
+    <!-- HOW MIGHT WE -->
+    <section class="section" id="hmw">
+      <p class="section__label">05 &mdash; Problem Statement</p>
+      <h2 class="section__title">How might we guide people toward confident purchase decisions that align with their goals?</h2>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">By transforming a cluttered, overwhelming process into a simple, trustworthy experience that empowers confident decisions.</p>
+      </div>
+
+      <p>The gap wasn't about adding more information. It was about making the right information easier to trust and act on.</p>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="Browsing online vs. TBD" />
+        <p class="figure__caption">The status quo vs. what TBD makes possible.</p>
+      </div>
+    </section>
+
+
+    <section class="section" id="personas">
+      <p class="section__label">06 &mdash; Ideation</p>
+      <h2 class="section__title">Two very different shoppers. One shared frustration.</h2>
+
+      <p>Two primary archetypes, same frustration, opposite approaches.</p>
+
+      <div class="persona-grid">
+        <div class="persona-card">
+          <div class="persona-card__header">
+            <img src="assets/David.svg" alt="David persona" style="height:210px;margin-bottom:0.85rem;display:block;margin-left:auto;margin-right:auto;" />
+            <p class="persona-card__name">David, The Data-Driven Buyer</p>
+            <p class="persona-card__meta">
+              Age 34 &middot; Data Analyst &middot; Single<br>
+              Trait: Analytical<br>
+              Motivation: ROI over hype<br>
+              Pain point: Distrusts vague claims
+            </p>
+          </div>
+          <div class="persona-card__body">
+            <p class="persona-card__goals-label">Goals</p>
+            <ul class="persona-card__goals">
+              <li>A quality, reliable analytical tool</li>
+              <li>Transparency in recommendation reasoning</li>
+              <li>Confidence in long-term value</li>
+            </ul>
+            <p class="persona-card__quote">"Show me the data, and I'll make the decision."</p>
+          </div>
+        </div>
+
+        <div class="persona-card">
+          <div class="persona-card__header">
+            <img src="assets/Tina.svg" alt="Tina persona" style="height:210px;margin-bottom:0.85rem;display:block;margin-left:auto;margin-right:auto;" />
+            <p class="persona-card__name">Time-Crunch Tina</p>
+            <p class="persona-card__meta">
+              Age 36 &middot; Professional &amp; Parent<br>
+              Trait: Time-pressed<br>
+              Motivation: Convenience above all<br>
+              Pain point: Overwhelmed by options
+            </p>
+          </div>
+          <div class="persona-card__body">
+            <p class="persona-card__goals-label">Goals</p>
+            <ul class="persona-card__goals">
+              <li>Quick, reliable comparisons</li>
+              <li>Clear, trustworthy recommendations</li>
+              <li>Stress-free, time-saving experience</li>
+            </ul>
+            <p class="persona-card__quote">"Make it simple, trustworthy, and save me time."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- DESIGN SYSTEM -->
+    <section class="section" id="design">
+      <p class="section__label">07 &mdash; Design System</p>
+      <h2 class="section__title">A system built around clarity and confidence.</h2>
+
+      <p>Every decision reinforces our four core values: <strong>Confidence</strong>, <strong>Clarity</strong>, <strong>Ease</strong>, and <strong>Determination</strong>.</p>
+
+      <h2>Typography</h2>
+      <p>Manrope's geometric letterforms and wide weight range create clear hierarchy. Smart and approachable.</p>
+
+      <div class="figure">
+        <img class="type_image" src="assets/typography.png" alt="TBD typography scale" />
+        <p class="figure__caption">Typography scale: H1 Bold 40pt down to Body Copy 14pt.</p>
+      </div>
+
+      <h2>Color</h2>
+      <p>Deep navy (<strong>#01203F</strong>) anchors trust. Electric blue-purple (<strong>#4949E9</strong>) drives action. Neutrals keep comparison data readable.</p>
+
+      <div class="figure">
+        <img class="colors_image" src="assets/Colors_tbd.png" alt="TBD color system" />
+        <p class="figure__caption">Primary, secondary, utility, and neutral palettes.</p>
+      </div>
+
+      <h3>Logo</h3>
+      
+
+      <div class="logo-description">
+        <img class="tbd-logo-animation" src="assets/tbd-logo-animation.gif" alt="TBD logo and brand values" />
+        <p>A price-tag icon form roots the brand in its shopping context.</p>
+      </div>
+
+      <h3>Icons</h3>
+      <p>Rounded icons with accent-color fills for active states. Category icons ground the UI in familiar objects.</p>
+
+      <div>
+      <div class="icons-container">
+        <img  src="assets/icons_tbd.png" alt="TBD icon set and key UI components" />
+        <img  src="assets/icon_style_tbd.png" alt="TBD icon set and key UI components" class="icon-style-image"/>
+        <img  src="assets/category_icons.png" alt="TBD icon set and key UI components" />
+        </div>
+      </div>
+
+      <h3>Key Components</h3>
+      <p>Key interaction patterns — checkboxes, sliders, comparison tables, tabs, and loaders — were designed as a cohesive system.</p>
+
+      <div>
+      <div class="icons-container">
+        <div>
+          <h4>Checkboxes</h4>
+          <img  src="/assets/checkboxes_tbd.png" alt="" />
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <img  src="assets/categories_tbd.png" alt="" class=""/>
+        </div>
+        <div>
+          <h4>Filters</h4>
+          <img  src="assets/filters_tbd.png" alt="" />
+        </div>
+        <div>
+          <h4>Buttons &amp; Inputs</h4>
+          <img  src="assets/buttons_tbd.png" alt="" />
+        </div>
+        <div>
+          <h4>Table</h4>
+          <img  src="assets/table_tbd.png" alt="" />
+        </div>
+        <div>
+          <h4>Loader</h4>
+          <img  src="assets/loader_tbd.gif" alt="" />
+        </div>
+        <div>
+          <h4>Tabs</h4>
+          <img  src="assets/tabs_tbd.gif" alt="" />
+        </div>
+        <div>
+          <h4>Slider</h4>
+          <img  src="assets/slider_tbd.gif" alt="" />
+        </div>
+        <div>
+          <h4></h4>
+          <img  src="assets/prototype_sofa_selection.gif" alt="" />
+        </div>
+        <div>
+          <h4></h4>
+          <img  src="assets/prototype_tabs_tbd.gif" alt="" />
+        </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <p class="section__label">08 &mdash; Features</p>
+      <h2 class="section__title">Your needs. Your matches. Your confidence.</h2>
+
+      <p>TBD starts by understanding <em>you</em>, then does the heavy lifting.</p>
+
+      <h3>Personalized Onboarding</h3>
+      <p>Before showing a single product, TBD asks what matters: how you'll use it, how often, what's your priority. A short questionnaire transforms vague intent into a precise product brief.</p>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">"Make it simple, trustworthy, and save me time."</p>
+        <p class="pull-quote__attr">&mdash; Time-Crunch Tina</p>
+      </div>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="TBD onboarding flow" />
+        <p class="figure__caption">From vague need to personalized brief in under a minute.</p>
+      </div>
+
+      <h3>Curated Shortlist</h3>
+      <p>No more endless scrolling. TBD surfaces the top 5 products that match your goals. Instead of 800+ results, you're choosing from a focused, pre-qualified set.</p>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="TBD curated shortlist" />
+        <p class="figure__caption">Top 5 matches — curated to your goals, ready to compare.</p>
+      </div>
+
+      <h3>Goal Alignment Comparison</h3>
+      <p>Pick any two products and TBD scores them against your priorities. Each score is a clear 0-10 bar, making trade-offs instantly visible.</p>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">"Show me the data, and I'll make the decision."</p>
+        <p class="pull-quote__attr">&mdash; David, The Data-Driven Buyer</p>
+      </div>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="TBD goal alignment comparison view" />
+        <p class="figure__caption">Side-by-side goal alignment scoring with transparent sourcing.</p>
+      </div>
+
+      <h3>Transparent Recommendations</h3>
+      <p>TBD doesn't just tell you what to buy, it tells you <em>why</em>. Every recommendation includes a plain-English rationale with sourced ratings, so you always know where the data comes from.</p>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="TBD recommendation screen" />
+        <p class="figure__caption">Our Recommendation — sourced ratings, goal-linked reasoning, one clear next step.</p>
+      </div>
+    </section>
+
+
+    <!-- USABILITY TESTING -->
+    <section class="section" id="usability">
+      <p class="section__label">09 &mdash; Test &amp; Refine</p>
+      <h2 class="section__title">Learning from users &amp; critique.</h2>
+
+      <p>Real participants. Real feedback. Three themes shaped our final iterations.</p>
+
+      <div class="figure">
+        <img class="figure__img" src="" alt="Usability test synthesis board" />
+        <p class="figure__caption">Synthesis board: findings mapped across the full prototype flow.</p>
+      </div>
+
+      <h4>Finding 1 — Trust &amp; Sources</h4>
+      <p><strong>What we heard:</strong> Users were skeptical of AI-generated scores. They wanted to see the evidence behind the recommendation, not just the output.</p>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">"I don't trust the AI stars — I want to see it referencing sources so I know it's not making it up."</p>
+        <p class="pull-quote__attr">&mdash; Usability Participant</p>
+      </div>
+
+      <div class="before-after">
+        <div>
+          <p class="before-after__label">Before</p>
+          <img class="before-after__img" src="assets/usability1_trust.png" alt="Before: recommendation without clear sourcing" />
+        </div>
+        <div class="before-after__arrow">→</div>
+        <div>
+          <p class="before-after__label">After</p>
+          <img class="before-after__img" id="corners-fix"src="assets/usability1_trust_after.png" alt="After: recommendation with sourced ratings" />
+        </div>
+      </div>
+
+      <p><strong>Update:</strong> We added source attribution to all ratings and restructured the recommendation card to surface reasoning before conclusion.</p>
+
+      <h4>Finding 2 — Content Clarity</h4>
+      <p><strong>What we heard:</strong> Gradient bars were visually interesting but hard to read. Users valued clarity over aesthetics.</p>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">"The gradient isn't easy to read. I like how it marks off what's important... I think these are from reviews..?"</p>
+        <p class="pull-quote__attr">&mdash; Usability Participant</p>
+      </div>
+
+      <div class="before-after">
+        <div>
+          <p class="before-after__label">Before</p>
+          <img class="before-after__img" src="assets/usability2_clarity.png" alt="Before: gradient goal bars" />
+        </div>
+        <div class="before-after__arrow">→</div>
+        <div>
+          <p class="before-after__label">After</p>
+          <img class="before-after__img" src="assets/usability2_clarity_after.png" alt="After: clean tabular goal alignment" />
+        </div>
+      </div>
+
+      <p><strong>Update:</strong> Replaced gradient bars with a cleaner tabular layout. Visuals support the data rather than decorate it.</p>
+
+      <h4>Finding 3 — Depth of Information</h4>
+      <p><strong>What we heard:</strong> Some users wanted deeper specs. Others felt the view was already overwhelming.</p>
+
+      <div class="before-after">
+        <div>
+          <p class="before-after__label">Before</p>
+          <img class="before-after__img" src="assets/usability3_depth.png" alt="Before: all information shown at once" />
+        </div>
+        <div class="before-after__arrow">→</div>
+        <div>
+          <p class="before-after__label">After</p>
+          <img class="before-after__img" src="assets/usability3_depth_after.png" alt="After: progressive disclosure with individual product detail" />
+        </div>
+      </div>
+
+      <p><strong>Update:</strong> We introduced progressive disclosure, an individual product detail view with expanded specs, so depth is available without being forced on everyone.</p>
+    </section>
+
+
+    <!-- NEXT STEPS -->
+    <section class="section" id="next-steps">
+      <p class="section__label">10 &mdash; Next Steps</p>
+      <h2 class="section__title">Imagining what's possible.</h2>
+
+      <p>TBD is a foundation, not a finish line.</p>
+
+      <div class="next-steps">
+        <div class="next-steps__col">
+          <h4>Near Term</h4>
+          <ul class="styled-list">
+            <li>Explore additional key filters like budget range and brand preference</li>
+            <li>Deepen pricing transparency as an additional layer of purchasing confidence</li>
+            <li>Fine-tune checkout handoff or browser extension integration</li>
+          </ul>
+        </div>
+        <div class="next-steps__col">
+          <h4>Longer Term</h4>
+          <ul class="styled-list">
+            <li>Refine how the app grows with the user — building a persistent preference profile</li>
+            <li>Expand product categories beyond furniture and electronics</li>
+            <li>Explore shared comparisons for household or group purchasing decisions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- WHAT WE LEARNED -->
+    <section class="section" id="learning">
+      <p class="section__label">11 &mdash; Reflection</p>
+      <h2 class="section__title">What we learned.</h2>
+
+      <div class="learnings-grid">
+        <div class="learning-card">
+          <p class="learning-card__heading">Have a Reason Why</p>
+          <p>If you can't articulate why a design decision is there, it probably shouldn't be.</p>
+        </div>
+        <div class="learning-card">
+          <p class="learning-card__heading">Clarity Beats Cleverness</p>
+          <p>Users chose legible over beautiful every time. A gradient that looks great in Figma can erode trust when it makes data harder to read.</p>
+        </div>
+        <div class="learning-card">
+          <p class="learning-card__heading">Common Threads</p>
+          <p>Watching someone hesitate is richer data than what they say in an interview.</p>
+        </div>
+        <div class="learning-card">
+          <p class="learning-card__heading">Pressure Test Early</p>
+          <p>Real users surface things critique misses. Test early, test often.</p>
+        </div>
+        <div class="learning-card">
+          <p class="learning-card__heading">Trust Is Earned</p>
+          <p>Users are skeptical by default. Sourcing and transparency aren't nice-to-haves, they're the product.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <p class="footer__name">TBD &middot; MUXD 5203.02 &middot; 2025</p>
+      <div class="footer__links">
+        <a href="#">Portfolio</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Prototype</a>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('.section[id], .hero');
+  const navLinks = document.querySelectorAll('.nav-list a');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        document.querySelectorAll(`.nav-list a[href="#${entry.target.id}"]`)
+          .forEach(a => a.classList.add('active'));
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const drawerClose  = document.getElementById('drawerClose');
+  const navOverlay   = document.getElementById('navOverlay');
+  const mobileDrawer = document.getElementById('mobileNavDrawer');
+
+  function openDrawer() {
+    mobileDrawer.classList.add('open');
+    navOverlay.classList.add('open');
+    document.body.classList.add('nav-open');
+    hamburgerBtn.setAttribute('aria-expanded', 'true');
+    navOverlay.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeDrawer() {
+    mobileDrawer.classList.remove('open');
+    navOverlay.classList.remove('open');
+    document.body.classList.remove('nav-open');
+    hamburgerBtn.setAttribute('aria-expanded', 'false');
+    navOverlay.setAttribute('aria-hidden', 'true');
+  }
+
+  hamburgerBtn.addEventListener('click', openDrawer);
+  drawerClose.addEventListener('click', closeDrawer);
+  navOverlay.addEventListener('click', closeDrawer);
+  mobileDrawer.querySelectorAll('a').forEach(l => l.addEventListener('click', closeDrawer));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+</script>
+
+</body>
+</html>
