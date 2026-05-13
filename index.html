@@ -31,10 +31,10 @@
     <li><a href="#team">Team</a></li>
     <li><a href="#problem">The Challenge</a></li>
     <li><a href="#landscape">Current Landscape</a></li>
-    <li><a href="#hmw">Problem Statement</a></li>
     <li><a href="#personas">Ideation</a></li>
+    <li><a href="#hmw">Problem Statement</a></li>
+    <li><a href="#features">Solution</a></li>
     <li><a href="#design">Design System</a></li>
-    <li><a href="#features">Features</a></li>
     <li><a href="#usability">Usability Testing</a></li>
     <li><a href="#next-steps">Next Steps</a></li>
     <li><a href="#learning">What We Learned</a></li>
@@ -53,10 +53,10 @@
         <li><a href="#team">Team</a></li>
         <li><a href="#problem">The Challenge</a></li>
         <li><a href="#landscape">Current Landscape</a></li>
-        <li><a href="#hmw">Problem Statement</a></li>
         <li><a href="#personas">Ideation</a></li>
+        <li><a href="#hmw">Problem Statement</a></li>
+        <li><a href="#features">Solution</a></li>
         <li><a href="#design">Design System</a></li>
-        <li><a href="#features">Features</a></li>
         <li><a href="#usability">Usability Testing</a></li>
         <li><a href="#next-steps">Next Steps</a></li>
         <li><a href="#learning">What We Learned</a></li>
@@ -125,30 +125,32 @@
       <h2 class="section__title">Meet the Team</h2>
 
       <div class="team-grid">
+        <div class="team-card team-card--me">
+          <span class="team-card__me-badge">me!</span>
+          <img class="team-card__avatar" src="assets/mary-headshot.png" alt="Mary Wilder" />
+          <p class="team-card__name">Mary Wilder</p>
+          <p class="team-card__role">UX Designer</p>
+          <p class="team-card__focus"><strong>Focus:</strong> Design System, Prototyping, Usability Testing</p>
+        </div>
         <div class="team-card">
           <img class="team-card__avatar" src="assets/kiana-headshot.png" alt="Kiana Suchecki" />
           <p class="team-card__name">Kiana Suchecki</p>
           <p class="team-card__role">UX Designer</p>
-        </div>
-        <div class="team-card">
-          <img class="team-card__avatar" src="assets/mary-headshot.png" alt="Mary Wilder" />
-          <p class="team-card__name">Mary Wilder</p>
-          <p class="team-card__role">UX Designer</p>
+          <p class="team-card__focus"><strong>Focus:</strong> Accessibility, User Flows, Usability Testing</p>
         </div>
         <div class="team-card">
           <img class="team-card__avatar" src="assets/rucha-headshot.png" alt="Rucha Sardesai" />
           <p class="team-card__name">Rucha Sardesai</p>
           <p class="team-card__role">UX Designer</p>
+          <p class="team-card__focus"><strong>Focus:</strong> Design System, User Flows, Research</p>
         </div>
         <div class="team-card">
           <img class="team-card__avatar" src="assets/Jamal-headshot.png" alt="Jamal Simpson" />
           <p class="team-card__name">Jamal Simpson</p>
           <p class="team-card__role">UX Designer</p>
+          <p class="team-card__focus"><strong>Focus:</strong> Branding, Research, Competitive Analysis</p>
         </div>
       </div>
-
-      <h3>My Role</h3>
-      <p>[Describe your specific contributions here — what did you own or lead? What skills did you develop or apply? For example: research synthesis, interaction design, prototyping, usability facilitation, design system work, etc.]</p>
     </section>
 
 
@@ -159,7 +161,7 @@
 
       <p>Shoppers sift through hundreds of products, dozens of review sites, and an avalanche of ads just to buy a sofa or a pair of headphones. The tools that exist aren't built to help. They're built to sell.</p>
 
-      <h3 class="journey-heading">Current User Journey</h3>
+      <h3 class="journey-heading">Current User Experience</h3>
       <p class="journey-subtitle">Buying something online, step by painful step.</p>
 
       <div class="journey-wrapper">
@@ -178,6 +180,7 @@
           </div>
           <div class="journey-step__body">
             <p class="journey-step__title">Need Identified</p>
+            <p class="journey-step__desc">You realize you need something — a new laptop, a blender, a mattress. Simple enough. Then you open a browser and instantly face 47 tabs worth of options.</p>
             <span class="journey-step__problem">Too many choices</span>
           </div>
         </li>
@@ -188,6 +191,7 @@
           </div>
           <div class="journey-step__body">
             <p class="journey-step__title">Research &amp; Discovery</p>
+            <p class="journey-step__desc">You bounce between Reddit threads, YouTube reviews, brand websites, and "best of" listicles — each one contradicting the last. Nothing feels trustworthy or complete.</p>
             <span class="journey-step__problem">Scattered, conflicting info</span>
           </div>
         </li>
@@ -198,6 +202,7 @@
           </div>
           <div class="journey-step__body">
             <p class="journey-step__title">Comparison</p>
+            <p class="journey-step__desc">You try to manually compare products across different sites — copying specs into a notes app, cross-referencing prices, hoping you're not missing something important. There's no single place to do this.</p>
             <span class="journey-step__problem">No centralized tool</span>
           </div>
         </li>
@@ -208,6 +213,7 @@
           </div>
           <div class="journey-step__body">
             <p class="journey-step__title">Decision Fatigue</p>
+            <p class="journey-step__desc">Hours in, you've read too much and retained too little. Every option feels equally valid — or equally risky. The more you research, the less confident you feel.</p>
             <span class="journey-step__problem">Overwhelmed by noise</span>
           </div>
         </li>
@@ -218,6 +224,7 @@
           </div>
           <div class="journey-step__body">
             <p class="journey-step__title">Regret or Abandon</p>
+            <p class="journey-step__desc">You either give up entirely or make a purchase you're not sure about — and wonder for weeks if you made the right call. Either way, the process failed you.</p>
             <span class="journey-step__problem">Not confident in choice</span>
           </div>
         </li>
@@ -271,25 +278,8 @@
 
     <!-- PERSONAS -->
     <!-- HOW MIGHT WE -->
-    <section class="section" id="hmw">
-      <p class="section__label">05 &mdash; Problem Statement</p>
-      <h2 class="section__title">How might we guide people toward confident purchase decisions that align with their goals?</h2>
-
-      <div class="pull-quote">
-        <p class="pull-quote__text">By transforming a cluttered, overwhelming process into a simple, trustworthy experience that empowers confident decisions.</p>
-      </div>
-
-      <p>The gap wasn't about adding more information. It was about making the right information easier to trust and act on.</p>
-
-      <div class="figure">
-        <img class="figure__img" src="" alt="Browsing online vs. TBD" />
-        <p class="figure__caption">The status quo vs. what TBD makes possible.</p>
-      </div>
-    </section>
-
-
     <section class="section" id="personas">
-      <p class="section__label">06 &mdash; Ideation</p>
+      <p class="section__label">05 &mdash; Ideation</p>
       <h2 class="section__title">Two very different shoppers. One shared frustration.</h2>
 
       <p>Two primary archetypes, same frustration, opposite approaches.</p>
@@ -342,9 +332,77 @@
     </section>
 
 
+    <section class="section" id="hmw">
+      <p class="section__label">06 &mdash; Problem Statement</p>
+      <h2 class="problem-statement">Shoppers <span>want to make smart purchase decisions</span>, but organizing and evaluating the <span>endless options</span> available online is <span>overwhelming.</span> Without a clear way to compare products against their own needs, they're left guessing, and often <span>end up with purchases they regret.</span></h2>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <p class="section__label">07 &mdash; Our Solution</p>
+
+      <h2 class="section__title">So, how might we guide people toward confident purchase decisions that align with their goals?</h2>
+
+      <div class="pull-quote">
+        <p class="pull-quote__text">By transforming a cluttered, overwhelming process into a simple, trustworthy experience that empowers confident decisions.</p>
+      </div>
+
+      <p>The gap wasn't about adding more information. It was about making the right information easier to trust and act on.</p>
+
+      <h2 class="section__title">Your needs. Your matches. Your confidence.</h2>
+
+      <p>TBD starts by understanding <em>you</em>, then does the heavy lifting.</p>
+
+      <div class="feature-row">
+        <div class="feature-row__text">
+          <h3>Personalized Onboarding</h3>
+          <p>Before showing a single product, TBD asks what matters: how you'll use it, how often, what's your priority. A short questionnaire transforms vague intent into a precise product brief.</p>
+          <div class="pull-quote">
+            <p class="pull-quote__text">"Make it simple, trustworthy, and save me time."</p>
+            <p class="pull-quote__attr">&mdash; Time-Crunch Tina</p>
+          </div>
+        </div>
+        <div class="feature-row__media">
+          <img class="feature-row__img" src="assets/personalized-onboarding.gif" alt="TBD onboarding flow" />
+          <p class="figure__caption">From vague need to personalized brief in under a minute.</p>
+        </div>
+      </div>
+
+      <div class="feature-row feature-row--flip">
+        <div class="feature-row__text">
+          <h3>Curated Shortlist</h3>
+          <p>No more endless scrolling. TBD surfaces the top 5 products that match your goals. Instead of 800+ results, you're choosing from a focused, pre-qualified set.</p>
+        </div>
+        <div class="feature-row__media">
+          <img class="feature-row__img" src="assets/curated-shortlist.gif" alt="TBD curated shortlist" />
+          <p class="figure__caption">Top 5 matches — curated to your goals, ready to compare.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-row__text">
+          <h3>Goal Alignment Comparison</h3>
+          <p>Pick any two products and TBD scores them against your priorities. Each score is a clear 0-10 bar, making trade-offs instantly visible.</p>
+          <div class="pull-quote">
+            <p class="pull-quote__text">"Show me the data, and I'll make the decision."</p>
+            <p class="pull-quote__attr">&mdash; David, The Data-Driven Buyer</p>
+          </div>
+          <h3>Transparent Recommendations</h3>
+          <p>TBD doesn't just tell you what to buy, it tells you <em>why</em>. Every recommendation includes a plain-English rationale with sourced ratings, so you always know where the data comes from.</p>
+        </div>
+        <div class="feature-row__media">
+          <img class="feature-row__img" src="assets/alignment-comparison.gif" alt="TBD goal alignment comparison view" />
+          <p class="figure__caption">Side-by-side scoring and transparent recommendations.</p>
+        </div>
+      </div>
+    </section>
+
+
     <!-- DESIGN SYSTEM -->
     <section class="section" id="design">
-      <p class="section__label">07 &mdash; Design System</p>
+      <p class="section__label">08 &mdash; Design System</p>
       <h2 class="section__title">A system built around clarity and confidence.</h2>
 
       <p>Every decision reinforces our four core values: <strong>Confidence</strong>, <strong>Clarity</strong>, <strong>Ease</strong>, and <strong>Determination</strong>.</p>
@@ -366,7 +424,7 @@
       </div>
 
       <h3>Logo</h3>
-      
+
 
       <div class="logo-description">
         <img class="tbd-logo-animation" src="assets/tbd-logo-animation.gif" alt="TBD logo and brand values" />
@@ -411,76 +469,17 @@
         </div>
         <div>
           <h4>Loader</h4>
-          <img  src="assets/loader_tbd.gif" alt="" />
+          <img  src="assets/loader_animation.gif" alt="" />
         </div>
         <div>
           <h4>Tabs</h4>
-          <img  src="assets/tabs_tbd.gif" alt="" />
+          <img  src="assets/tabs-animation.gif" alt="" />
         </div>
         <div>
           <h4>Slider</h4>
-          <img  src="assets/slider_tbd.gif" alt="" />
-        </div>
-        <div>
-          <h4></h4>
-          <img  src="assets/prototype_sofa_selection.gif" alt="" />
-        </div>
-        <div>
-          <h4></h4>
-          <img  src="assets/prototype_tabs_tbd.gif" alt="" />
+          <img  src="assets/slider-animation.gif" alt="" />
         </div>
         </div>
-      </div>
-    </section>
-
-
-    <!-- FEATURES -->
-    <section class="section" id="features">
-      <p class="section__label">08 &mdash; Features</p>
-      <h2 class="section__title">Your needs. Your matches. Your confidence.</h2>
-
-      <p>TBD starts by understanding <em>you</em>, then does the heavy lifting.</p>
-
-      <h3>Personalized Onboarding</h3>
-      <p>Before showing a single product, TBD asks what matters: how you'll use it, how often, what's your priority. A short questionnaire transforms vague intent into a precise product brief.</p>
-
-      <div class="pull-quote">
-        <p class="pull-quote__text">"Make it simple, trustworthy, and save me time."</p>
-        <p class="pull-quote__attr">&mdash; Time-Crunch Tina</p>
-      </div>
-
-      <div class="figure">
-        <img class="figure__img" src="" alt="TBD onboarding flow" />
-        <p class="figure__caption">From vague need to personalized brief in under a minute.</p>
-      </div>
-
-      <h3>Curated Shortlist</h3>
-      <p>No more endless scrolling. TBD surfaces the top 5 products that match your goals. Instead of 800+ results, you're choosing from a focused, pre-qualified set.</p>
-
-      <div class="figure">
-        <img class="figure__img" src="" alt="TBD curated shortlist" />
-        <p class="figure__caption">Top 5 matches — curated to your goals, ready to compare.</p>
-      </div>
-
-      <h3>Goal Alignment Comparison</h3>
-      <p>Pick any two products and TBD scores them against your priorities. Each score is a clear 0-10 bar, making trade-offs instantly visible.</p>
-
-      <div class="pull-quote">
-        <p class="pull-quote__text">"Show me the data, and I'll make the decision."</p>
-        <p class="pull-quote__attr">&mdash; David, The Data-Driven Buyer</p>
-      </div>
-
-      <div class="figure">
-        <img class="figure__img" src="" alt="TBD goal alignment comparison view" />
-        <p class="figure__caption">Side-by-side goal alignment scoring with transparent sourcing.</p>
-      </div>
-
-      <h3>Transparent Recommendations</h3>
-      <p>TBD doesn't just tell you what to buy, it tells you <em>why</em>. Every recommendation includes a plain-English rationale with sourced ratings, so you always know where the data comes from.</p>
-
-      <div class="figure">
-        <img class="figure__img" src="" alt="TBD recommendation screen" />
-        <p class="figure__caption">Our Recommendation — sourced ratings, goal-linked reasoning, one clear next step.</p>
       </div>
     </section>
 
@@ -490,11 +489,11 @@
       <p class="section__label">09 &mdash; Test &amp; Refine</p>
       <h2 class="section__title">Learning from users &amp; critique.</h2>
 
-      <p>Real participants. Real feedback. Three themes shaped our final iterations.</p>
-
       <div class="figure">
-        <img class="figure__img" src="" alt="Usability test synthesis board" />
-        <p class="figure__caption">Synthesis board: findings mapped across the full prototype flow.</p>
+        <p><b>Real participants. Real feedback.</b> After conducting usability tests with 8 individuals, we identified three themes shaped our final iterations.</p>
+        <img class="insights__img" src="assets/research-insights.png" alt="Usability test synthesis board" />
+       
+        <p class="figure__caption">Screenshot of our Figjam board - We organized our insights and identified common themes. </p>
       </div>
 
       <h4>Finding 1 — Trust &amp; Sources</h4>
