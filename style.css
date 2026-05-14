@@ -697,7 +697,7 @@
         padding: 0.85rem 1.25rem;
       }
 
-      .mobile-header__title { font-size: 0.95rem; font-weight: 800; color: var(--color-accent); }
+      .mobile-header__logo { height: 32px; width: auto; }
 
       .nav-overlay { display: block; pointer-events: none; }
       .nav-overlay.open { pointer-events: all; }
@@ -716,4 +716,5 @@
       .journey-step__problem { display: inline-block; }
       .hero__title { font-size: 2rem; }
       .main { padding: 0 1.25rem; }
+      .learning-card__heading { color: var(--color-accent) !important; }
     }
