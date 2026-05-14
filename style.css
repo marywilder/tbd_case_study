@@ -697,7 +697,7 @@
         padding: 0.85rem 1.25rem;
       }
 
-      .mobile-header__logo { height: 32px; width: auto; }
+      .mobile-header__logo { height: 28px; width: 28px; object-fit: contain; }
 
       .nav-overlay { display: block; pointer-events: none; }
       .nav-overlay.open { pointer-events: all; }
