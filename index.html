@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="style.css">
   
 </head>
-<body>
+<body id="top">
 
 <header class="mobile-header">
   <span class="mobile-header__title">TBD</span>
@@ -68,11 +68,12 @@
 
     <!-- HERO -->
     <section class="hero">
-      <p class="hero__eyebrow">UX Case Study &middot; MUXD 5203.02 &middot; August 2025</p>
+      <p class="hero__eyebrow">Industry Challenge &middot; MICA UXD MPS &middot; August 2025</p>
       <img class="hero__image" src="assets/tbd-header-image.gif" alt="TBD app hero screenshot" />
       <h1 class="hero__title">Helping you cut through the noise<span> of endless tabs, scattered reviews, and decision fatigue.</span></h1>
+      <p class="hero__mary_wilder"><b>Case Study by <span>Mary Wilder</span></b></p>
     </section>
-
+    
 
     <!-- OVERVIEW -->
     <section class="section" id="overview">
@@ -280,9 +281,21 @@
     <!-- HOW MIGHT WE -->
     <section class="section" id="personas">
       <p class="section__label">05 &mdash; Ideation</p>
+      <h2 class="section__title">Validating the problem</h2>
+      <p>Before we could define the problem, we needed to understand where the friction actually lives. We conducted <strong>5 live interviews</strong> and collected <strong>17 survey responses</strong> to uncover what makes <strong>online product comparison</strong> so frustrating.</p>
+
+        <div class="research-figure">
+          <img src="assets/product-research.png" alt="initial user research" />
+        </div>
+
+        <p>We organized the findings in <strong>FigJam</strong> and quickly started to see <strong>patterns in the insights</strong>.</p>
+
+        <div class="research-figure">
+          <img src="assets/initial-user-research.png" alt="initial user research" />
+        </div>
       <h2 class="section__title">Two very different shoppers. One shared frustration.</h2>
 
-      <p>Two primary archetypes, same frustration, opposite approaches.</p>
+      <p>Through this initial user research, we developed two primary archetypes, based on our findings. Same frustration, opposite approaches.</p>
 
       <div class="persona-grid">
         <div class="persona-card">
@@ -428,7 +441,7 @@
 
       <div class="logo-description">
         <img class="tbd-logo-animation" src="assets/tbd-logo-animation.gif" alt="TBD logo and brand values" />
-        <p>A price-tag icon form roots the brand in its shopping context.</p>
+        <p>The price-tag icon form roots the brand in its shopping context.</p>
       </div>
 
       <h3>Icons</h3>
@@ -490,7 +503,7 @@
       <h2 class="section__title">Learning from users &amp; critique.</h2>
 
       <div class="figure">
-        <p><b>Real participants. Real feedback.</b> After conducting usability tests with 8 individuals, we identified three themes shaped our final iterations.</p>
+        <p><b>Real participants. Real feedback.</b> After conducting usability tests with 8 individuals, we identified three themes that shaped our final iterations.</p>
         <img class="insights__img" src="assets/research-insights.png" alt="Usability test synthesis board" />
        
         <p class="figure__caption">Screenshot of our Figjam board - We organized our insights and identified common themes. </p>
@@ -501,7 +514,7 @@
 
       <div class="pull-quote">
         <p class="pull-quote__text">"I don't trust the AI stars — I want to see it referencing sources so I know it's not making it up."</p>
-        <p class="pull-quote__attr">&mdash; Usability Participant</p>
+        <p class="pull-quote__attr">&mdash; Usability Participant #3</p>
       </div>
 
       <div class="before-after">
@@ -522,8 +535,8 @@
       <p><strong>What we heard:</strong> Gradient bars were visually interesting but hard to read. Users valued clarity over aesthetics.</p>
 
       <div class="pull-quote">
-        <p class="pull-quote__text">"The gradient isn't easy to read. I like how it marks off what's important... I think these are from reviews..?"</p>
-        <p class="pull-quote__attr">&mdash; Usability Participant</p>
+        <p class="pull-quote__text">"The gradient isn't easy to read. I like how it marks off what's important... I think these are from reviews...?"</p>
+        <p class="pull-quote__attr">&mdash; Usability Participant #2</p>
       </div>
 
       <div class="before-after">
@@ -542,6 +555,10 @@
 
       <h4>Finding 3 — Depth of Information</h4>
       <p><strong>What we heard:</strong> Some users wanted deeper specs. Others felt the view was already overwhelming.</p>
+      <div class="pull-quote">
+        <p class="pull-quote__text">"This is a lot of information for my eyes to scan."</p>
+        <p class="pull-quote__attr">&mdash; Usability Participant #4</p>
+      </div>
 
       <div class="before-after">
         <div>
@@ -594,7 +611,7 @@
 
       <div class="learnings-grid">
         <div class="learning-card">
-          <p class="learning-card__heading">Have a Reason Why</p>
+          <p class="learning-card__heading">Every design choice needs an explanation</p>
           <p>If you can't articulate why a design decision is there, it probably shouldn't be.</p>
         </div>
         <div class="learning-card">
@@ -602,11 +619,11 @@
           <p>Users chose legible over beautiful every time. A gradient that looks great in Figma can erode trust when it makes data harder to read.</p>
         </div>
         <div class="learning-card">
-          <p class="learning-card__heading">Common Threads</p>
+          <p class="learning-card__heading">It's not all in the words</p>
           <p>Watching someone hesitate is richer data than what they say in an interview.</p>
         </div>
         <div class="learning-card">
-          <p class="learning-card__heading">Pressure Test Early</p>
+          <p class="learning-card__heading">Recieve user feedback early rather than late</p>
           <p>Real users surface things critique misses. Test early, test often.</p>
         </div>
         <div class="learning-card">
@@ -630,6 +647,10 @@
 </div>
 
 <script>
+  if (!window.location.hash) {
+    window.scrollTo(0, 0);
+  }
+
   const sections = document.querySelectorAll('.section[id], .hero');
   const navLinks = document.querySelectorAll('.nav-list a');
 
